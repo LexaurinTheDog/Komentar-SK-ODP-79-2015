@@ -734,3 +734,8 @@ Odsek 20 vymedzuje okruh oprávnených žiadateľov o súhlas na využívanie od
 
 Odsek 21 napokon dopĺňa osobitné náležitosti súhlasu na zmenu prevádzkovateľa skládky odpadov — nad rámec všeobecného katalógu podľa odseku 2 musí rozhodnutie identifikovať tak pôvodného prevádzkovateľa, ako aj jeho právneho nástupcu (obchodné meno, sídlo alebo miesto podnikania a identifikačné číslo organizácie, ak je pridelené) a samotnú skládku odpadov, ktorej sa zmena týka — táto dvojitá identifikácia je nevyhnutná najmä vzhľadom na prechod zodpovednosti za dodržiavanie podmienok súhlasu, za účelovú finančnú rezervu a za prípadné budúce uzavretie a následnú starostlivosť o skládku na nového prevádzkovateľa, ktorý tak vstupuje do všetkých práv a povinností spojených s existujúcim súhlasom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Sžk/41/2018](https://www.nsud.sk/data/att/cad/502333.0c0975.pdf) — 26. 5. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Sžk-41-2018.md)
+  > „Kasačnému súdu sa javí, že žaloba napriek určenia predmetu súdneho prieskumu primárne smeruje k spochybňovaniu vecne nasledujúcej a procedurálne oddelenej fázy správneho konania, v ktorej sa vzhľadom na spôsob povrchovej úpravy terénu s využitím odpadu vyžaduje okrem rozhodnutia o povolení banskej činnosti o likvidácie časti lomu aj vydanie súhlasu na využívanie odpadov na povrchovú úpravu terénu podľa § 97 ods. 1 písm. s) zákona č. 79/2015 Z. z. o odpadoch príslušným orgánom odpadového hospodárstva vo forme rozhodnutia v správnom konaní.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia, v ktorom § 97 ods. 1 písm. s) upravoval súhlas na využívanie odpadov na povrchovú úpravu terénu; podľa aktuálneho znenia ide o súhlas na využívanie odpadov na spätné zasypávanie.
