@@ -287,17 +287,27 @@ Odsek 3 zabezpečuje kontinuitu zodpovednosti počas prechodného obdobia — a�
 >
 > (1) Kto, čo aj z nedbanlivosti, nakladá s odpadmi v malom rozsahu v rozpore so všeobecne záväznými právnymi predpismi, potrestá sa odňatím slobody až na dva roky.
 >
-> (2) Odňatím slobody na šesť mesiacov až tri roky sa páchateľ potrestá, ak spácha čin uvedený v odseku 1 a vydá životné prostredie do nebezpečenstva vzniku väčšej škody, alebo vydá takýmto činom iného do nebezpečenstva ťažkej ujmy na zdraví alebo smrti.
+> (2) Odňatím slobody na šesť mesiacov až tri roky sa páchateľ potrestá, ak spácha čin uvedený v odseku 1
+> a) a vydá životné prostredie do nebezpečenstva vzniku väčšej škody, alebo
+> b) a vydá takýmto činom iného do nebezpečenstva ťažkej ujmy na zdraví alebo smrti.
 >
 > (3) Odňatím slobody na jeden rok až päť rokov sa páchateľ potrestá, ak spácha čin uvedený v odseku 1 v značnom rozsahu.
 >
-> (4) Odňatím slobody na tri roky až osem rokov sa páchateľ potrestá, ak spácha čin uvedený v odseku 1 a spôsobí ním ťažkú ujmu na zdraví alebo smrť, alebo ak ho spácha vo veľkom rozsahu.
+> (4) Odňatím slobody na tri roky až osem rokov sa páchateľ potrestá, ak spácha čin uvedený v odseku 1
+> a) a spôsobí ním ťažkú ujmu na zdraví alebo smrť, alebo
+> b) vo veľkom rozsahu.
 
 Táto samostatná položka nie je ustanovením zákona o odpadoch, ale odkazom na § 302 Trestného zákona (zákon č. 300/2005 Z. z.), na ktorý priamo a výslovne odkazuje § 19b ods. 2 písm. e) tohto zákona v rámci podmienok bezúhonnosti žiadateľa o postavenie právneho nástupcu prevádzkovateľa skládky odpadov. Zaradenie do prehľadu jednotiek tejto kapitoly reflektuje, že bez znalosti obsahu tejto trestnoprávnej normy nie je možné plne porozumieť podmienke bezúhonnosti podľa § 19b — preto je jej stručný výklad zaradený priamo tu, v kontexte, v ktorom sa naň zákon o odpadoch odvoláva.
 
 Skutková podstata trestného činu neoprávneného nakladania s odpadmi postihuje akékoľvek nakladanie s odpadmi v rozpore so všeobecne záväznými právnymi predpismi (teda porušenie hmotnoprávnych povinností najmä podľa zákona o odpadoch a jeho vykonávacích predpisov), pričom na naplnenie základnej skutkovej podstaty podľa odseku 1 postačuje už nedbanlivostné zavinenie a aspoň „malý rozsah" nakladania — ide teda o pomerne nízky prah trestnej zodpovednosti, ktorý zdôrazňuje verejný záujem na riadnom nakladaní s odpadmi. Kvalifikované skutkové podstaty potom postihujú prísnejšie tie prípady, keď protiprávne nakladanie s odpadmi buď vydá životné prostredie do nebezpečenstva väčšej škody, alebo iného do nebezpečenstva ťažkej ujmy na zdraví či smrti (odsek 2), keď je spáchané v značnom rozsahu (odsek 3), alebo keď spôsobí ťažkú ujmu na zdraví či smrť, prípadne je spáchané vo veľkom rozsahu (odsek 4) — konštrukcia teda kombinuje hľadisko rozsahu (kvantity) protiprávneho nakladania s odpadmi a hľadisko skutočne spôsobeného alebo hroziaceho následku.
 
 Práve preto, že ide o trestný čin priamo a špecificky spojený s odpadovým hospodárstvom (na rozdiel od všeobecných majetkových alebo environmentálnych trestných činov), zvolil zákonodarca v § 19b ods. 2 písm. e) práve túto skutkovú podstatu ako referenčný bod pre posúdenie bezúhonnosti žiadateľa o postavenie právneho nástupcu prevádzkovateľa skládky odpadov — subjekt, ktorý bol v uplynulých troch rokoch právoplatne odsúdený za neoprávnené nakladanie s odpadmi (vrátane prípadu, keď takto bol odsúdený štatutárny orgán žiadateľa – právnickej osoby alebo jeho člen), sa spravidla nepovažuje za dôveryhodného nositeľa dlhodobej zodpovednosti za prevádzku, uzavretie a následnú starostlivosť o skládku odpadov.
+
+**Význam právoplatného odsúdenia pre § 19b ods. 2 písm. e).** Pri tejto podmienke treba overiť právoplatné odsúdenie za trestný čin podľa § 302 Trestného zákona v posledných troch rokoch. Pri právnickej osobe sa podmienka vzťahuje aj na jej štatutárny orgán a jeho člena. Samotné postúpenie veci na trestné konanie také odsúdenie nepreukazuje.
+
+Rozdiel ilustruje starší rozsudok o príslušnosti správneho orgánu. Reálne náklady na odstránenie skládky presiahli odborný odhad. Kasačný súd vysvetlil, prečo bolo potrebné správne konanie zastaviť a vec postúpiť orgánom činným v trestnom konaní. O splnení podmienok podľa § 19b v tejto veci nerozhodoval.
+
+*NS SR, rozsudok z 27. 4. 2018, [10Asan/5/2017](https://obcan.justice.sk/content/public/item/06fb0c9c-00b0-4ee0-82e1-36cca7770c34), ECLI:SK:NSSR:2018:3016200043.1, body 23 až 25 a 28.*
 
 Ustanovenia § 20 až § 23 otvárajú samostatný, uzavretý regulačný blok nazvaný „Nakladanie s ortuťou", ktorý transponuje požiadavky práva Európskej únie a medzinárodného práva na nakladanie s ortuťou ako mimoriadne toxickou, perzistentnou a bioakumulatívnou látkou — ide predovšetkým o nariadenie Európskeho parlamentu a Rady (EÚ) 2017/852 o ortuti a o transpozíciu záväzkov vyplývajúcich z Minamatského dohovoru o ortuti (medzinárodná zmluva OSN z roku 2013, ktorej signatárom je aj Slovenská republika a Európska únia). Charakteristickým znakom tejto úpravy je, že namiesto klasického modelu „zhodnocovania" sa pri odpadovej ortuti dôsledne uplatňuje model jej definitívneho, nevratného zneškodnenia trvalým uložením — ortuť sa totiž na rozdiel od väčšiny iných kovov v odpadovom hospodárstve nezhodnocuje späť do obehu, ale je z hospodárskeho cyklu natrvalo vyradená z dôvodu jej vysokej toxicity a rizika opätovného uvoľnenia do životného prostredia.
 
